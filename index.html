@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 mga Utos ng Poligamiya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .commandments-list {
+            list-style-type: none;
+            margin-bottom: 40px;
+        }
+
+        .commandment-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .commandment-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .commandment-header {
+            padding: 15px 20px;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .commandment-number {
+            background: rgba(255, 255, 255, 0.2);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+
+        .commandment-text {
+            padding: 15px 20px;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .summary-section {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            border-radius: 0 10px 10px 0;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .summary-section:hover {
+            background-color: #ffeaa7;
+        }
+
+        .play-icon {
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ang 10 Mga Utos ng Poligamiya</h1>
+            <p class="subtitle">Paglilipat mula sa Nakaraang Relasyon</p>
+        </header>
+
+        <div class="content">
+            <ul class="commandments-list">
+                <li class="commandment-item" data-commandment="1">
+                    <div class="commandment-header">
+                        <span class="commandment-number">1</span>
+                        <span>Iwan ang Ex-Monogamiya at Ex-Bigamiya</span>
+                    </div>
+                    <div class="commandment-text">
+                        Huwag ka nang umuungoy sa iyong dating monogamiyang at bigamiyang relasyon.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="2">
+                    <div class="commandment-header">
+                        <span class="commandment-number">2</span>
+                        <span>Maraming Isda sa Dagat</span>
+                    </div>
+                    <div class="commandment-text">
+                        Tandaan na mayroong maraming pagpipilian sa labas ng iyong nakaraang koneksyon.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="3">
+                    <div class="commandment-header">
+                        <span class="commandment-number">3</span>
+                        <span>Kalimutan ang Nagrereklamo na Ex</span>
+                    </div>
+                    <div class="commandment-text">
+                        Kapag nagpapakita ng panghihinayang ang iyong ex, huwag mo silang pansinin.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="4">
+                    <div class="commandment-header">
+                        <span class="commandment-number">4</span>
+                        <span>Kasiyahan sa Bagong Kasama</span>
+                    </div>
+                    <div class="commandment-text">
+                        Ang iyong ex ay hangal; ikaw ay banal na masaya sa bagong kasama.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="5">
+                    <div class="commandment-header">
+                        <span class="commandment-number">5</span>
+                        <span>Bago taon, Bago Ex</span>
+                    </div>
+                    <div class="commandment-text">
+                        Tanggapin ang bagong simula bawat taon sa pamamagitan ng pagtanggap ng bagong romantikong koneksyon.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="6">
+                    <div class="commandment-header">
+                        <span class="commandment-number">6</span>
+                        <span>Isip sa Halip ng Puso</span>
+                    </div>
+                    <div class="commandment-text">
+                        Kapag nahihirapan ka sa kahihiyan, tandaan na ang problema ay nasa isip mo, hindi sa puso mo.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="7">
+                    <div class="commandment-header">
+                        <span class="commandment-number">7</span>
+                        <span>Ipiyok sa Ex</span>
+                    </div>
+                    <div class="commandment-text">
+                        Kapag nais mong bumalik sa lumang apoy, agad na ihip ang iyong likod sa kanila.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="8">
+                    <div class="commandment-header">
+                        <span class="commandment-number">8</span>
+                        <span>Iwan ang Pagbabalik ng Paghihiwalay</span>
+                    </div>
+                    <div class="commandment-text">
+                        Kapag nag-iinitiate ulit ng paghihiwalay ang iyong ex, ilabas sila at hanapin ang iba.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="9">
+                    <div class="commandment-header">
+                        <span class="commandment-number">9</span>
+                        <span>Hangal na Manunugot</span>
+                    </div>
+                    <div class="commandment-text">
+                        Kapag patuloy pa ring naniniwala si ex, kilalanin ang kanilang hangal at manatili sa malayo.
+                    </div>
+                </li>
+
+                <li class="commandment-item" data-commandment="10">
+                    <div class="commandment-header">
+                        <span class="commandment-number">10</span>
+                        <span>Tanggapin ang Poligamiya, Itakwil ang Monogamiya</span>
+                    </div>
+                    <div class="commandment-text">
+                        Tanggapin mo ang iyong rebound na third party at poligamiyang mga ugnayan habang tinatanggihan mo ang iyong dating monogamiyang at bigamiyang mga ugnayan, dahil ang nakaraan ay dapat manatiling nakaraan.
+                    </div>
+                </li>
+            </ul>
+
+            <div class="summary-section" id="summary">
+                <strong><span class="play-icon">▶️</span>Pinaliwanag:</strong> 
+                Lumipat mula sa nakaraang relasyon. Mayroong maraming pagpipilian. Kalimutan ang mga ex na nagrereklamo. Masaya ka sa bagong kasama. Tanggapin ang bagong relasyon bawat taon. Kontrolin ang iyong isip sa kahihiyan. Ipiyok ang lumang apoy. Iwan ang pagbabalik ng paghihiwalay. Kilalanin ang hangal na manunugot. Tanggapin ang poligamiya at itakwil ang monogamiya - ang nakaraan ay nakaraan.
+            </div>
+        </div>
+
+        <footer>
+            I-click mo kahit anong utos o ang pinaliwanag para marinig ang boses ng AI.
+        </footer>
+    </div>
+
+    <script>
+        // Check if speech synthesis is supported
+        const synth = window.speechSynthesis;
+
+        function speak(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'tl-PH'; // Set language to Tagalog
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to commandments
+        document.querySelectorAll('.commandment-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const commandmentNumber = item.getAttribute('data-commandment');
+                const commandmentText = item.querySelector('.commandment-text').textContent.trim();
+                
+                speak(`Utos ${commandmentNumber}: ${commandmentText}`);
+            });
+        });
+
+        // Add click event listener to summary
+        document.getElementById('summary').addEventListener('click', () => {
+            const summaryText = document.getElementById('summary').querySelector('strong').nextSibling.textContent.trim();
+            speak(summaryText);
+        });
+
+        // Optional: Add visual feedback when speaking
+        synth.onstart = () => {
+            document.body.style.opacity = '0.7';
+        };
+
+        synth.onend = () => {
+            document.body.style.opacity = '1';
+        };
+    </script>
+</body>
+</html>
